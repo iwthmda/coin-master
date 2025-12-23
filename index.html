@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LootCrest | Coin Master Rewards</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=JetBrains+Mono:wght@300;400;700&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #050505;
+      color: #ffffff;
+      font-family: 'Rajdhani', sans-serif;
+      overflow-x: hidden;
+    }
+    .font-orbitron { font-family: 'Orbitron', sans-serif; }
+    .font-mono { font-family: 'JetBrains+Mono', monospace; }
+    .neon-text { text-shadow: 0 0 10px #00ff88, 0 0 20px #00ff88; }
+    .neon-border { border-color: #00ff88; box-shadow: 0 0 10px #00ff88; }
+    .gold-glow { text-shadow: 0 0 10px #ffd700; }
+    .bg-blur-village {
+      background-image: url('https://picsum.photos/id/111/1920/1080?blur=10');
+      background-size: cover;
+      background-position: center;
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #0a0a0a;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #00ff88;
+      border-radius: 2px;
+    }
+    @keyframes urgent-pulse {
+      0%, 100% { 
+        box-shadow: 0 0 15px rgba(0, 255, 136, 0.4);
+        transform: scale(1);
+      }
+      50% { 
+        box-shadow: 0 0 45px rgba(0, 255, 136, 0.9), 0 0 20px rgba(255, 255, 255, 0.4);
+        transform: scale(1.02);
+      }
+    }
+    .animate-urgent-glow {
+      animation: urgent-pulse 0.8s ease-in-out infinite;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
